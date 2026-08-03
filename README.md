@@ -1,7 +1,5 @@
 # SCT_DS_1
 
-##  Task 01: Data Visualization
-
 ### 1 Objective
 Create a bar chart and histogram to visualize the distribution of a continuous variable using Python.
 
